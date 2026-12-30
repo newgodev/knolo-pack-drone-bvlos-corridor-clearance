@@ -1,0 +1,15 @@
+{
+  "caseId": "deny-geofence-tfr-conflict",
+  "expectedVerdict": "DENY_GEOFENCE_OR_TFR_CONFLICT",
+  "flightPlanId": "BVLOS-2026-03",
+  "plannedAltitudeFt": 320,
+  "notamAgeMin": 8,
+  "geofenceInsideCorridor": true,
+  "activeTfrConflict": true,
+  "c2LatencyMs": 95,
+  "redundantC2Ready": true,
+  "cloudCeilingFt": 2200,
+  "windSpeedKt": 10,
+  "visibilitySm": 8,
+  "instrumentWaiverApproved": false
+}

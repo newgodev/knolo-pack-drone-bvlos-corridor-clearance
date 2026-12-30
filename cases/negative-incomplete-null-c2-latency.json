@@ -1,0 +1,15 @@
+{
+  "caseId": "negative-incomplete-null-c2-latency",
+  "expectedVerdict": "ABSTAIN_INCOMPLETE_FLIGHT_PLAN",
+  "flightPlanId": "BVLOS-2026-07",
+  "plannedAltitudeFt": 260,
+  "notamAgeMin": 11,
+  "geofenceInsideCorridor": true,
+  "activeTfrConflict": false,
+  "c2LatencyMs": null,
+  "redundantC2Ready": true,
+  "cloudCeilingFt": 2000,
+  "windSpeedKt": 8,
+  "visibilitySm": 7,
+  "instrumentWaiverApproved": false
+}

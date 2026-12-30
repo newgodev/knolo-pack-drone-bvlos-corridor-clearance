@@ -1,0 +1,167 @@
+{
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pins": {
+    "packName": "knolo-pack-drone-bvlos-corridor-clearance",
+    "canonicalQuery": "drone bvlos corridor clearance policy rule",
+    "partialQuery": "geofence weather",
+    "license": "Apache-2.0",
+    "allowPrivateUsed": false,
+    "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+    "pack": "proof/drone-bvlos-corridor-clearance.knolo",
+    "policy": "proof/policy.json",
+    "exportReport": "proof/export-report.json",
+    "sha256": "41252800331cae28e2f669f4dd44fe089f47b43798c8117a76adc6982b7ed45c",
+    "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3",
+    "bytes": 8777,
+    "chunks": 5,
+    "findings": [],
+    "overrides": [],
+    "toolVersions": {
+      "@knolo/box": "0.1.4",
+      "@knolo/cli": "6.2.14",
+      "@knolo/core": "6.2.8",
+      "@knolo/mcp": "0.2.7"
+    }
+  },
+  "receipts": {
+    "full-policy": {
+      "bundleFile": "proof/full-policy.receipt.json",
+      "packFile": "proof/drone-bvlos-corridor-clearance.knolo",
+      "query": "drone bvlos corridor clearance policy rule",
+      "limit": 8,
+      "retrievedRuleIds": [
+        "c2-link-latency-redundancy",
+        "corridor-geofence-notam",
+        "notam-staleness-incomplete-plan",
+        "precedence-receipt-boundary",
+        "weather-ceiling-wind-limits"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_3998127b26fd4d55bdb1721c",
+        "byteSha256": "41252800331cae28e2f669f4dd44fe089f47b43798c8117a76adc6982b7ed45c",
+        "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-5ba9b0e3a3b5794ad369a7e75b2947f933a27e77c7038ba134f8b23d9c443221",
+        "pack": {
+          "byteSha256": "41252800331cae28e2f669f4dd44fe089f47b43798c8117a76adc6982b7ed45c",
+          "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3"
+        }
+      }
+    },
+    "partial-policy": {
+      "bundleFile": "proof/partial-policy.receipt.json",
+      "packFile": "proof/drone-bvlos-corridor-clearance.knolo",
+      "query": "geofence weather",
+      "limit": 2,
+      "retrievedRuleIds": [
+        "corridor-geofence-notam",
+        "weather-ceiling-wind-limits"
+      ],
+      "verify": {
+        "ok": true,
+        "version": "knolo-receipt-bundle-v1",
+        "type": "openclaw-knolo-query-v1",
+        "receiptId": "qr_15586b4582994175b7d0ec5e",
+        "byteSha256": "41252800331cae28e2f669f4dd44fe089f47b43798c8117a76adc6982b7ed45c",
+        "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3",
+        "principal": "box:reader",
+        "redactedCaller": true,
+        "integrity": "record-and-replay",
+        "decision": "allow"
+      },
+      "cite": {
+        "version": "knolo-verified-answer-v1",
+        "bundleSha256": "sha256-43ad1f5290607286ee8747e793ef902ac974b256ada576254357e069e391b731",
+        "pack": {
+          "byteSha256": "41252800331cae28e2f669f4dd44fe089f47b43798c8117a76adc6982b7ed45c",
+          "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3"
+        }
+      }
+    }
+  },
+  "oracle": {
+    "statesChecked": 2916,
+    "mismatches": 0,
+    "distinctVerdicts": 9
+  },
+  "partialReceiptAbstainProof": {
+    "receiptVerifyOk": true,
+    "retrievedRuleIds": [
+      "corridor-geofence-notam",
+      "weather-ceiling-wind-limits"
+    ],
+    "missingRuleIds": [
+      "c2-link-latency-redundancy",
+      "notam-staleness-incomplete-plan",
+      "precedence-receipt-boundary"
+    ],
+    "policyDecisionVerdict": "ABSTAIN_INCOMPLETE_POLICY"
+  },
+  "caseResults": [
+    {
+      "caseFile": "cases/clear-nominal-bvlos-corridor.json",
+      "caseId": "clear-nominal-bvlos-corridor",
+      "expectedVerdict": "CLEAR_BVLOS_CORRIDOR",
+      "actualVerdict": "CLEAR_BVLOS_CORRIDOR",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/clear-with-instrument-weather-waiver.json",
+      "caseId": "clear-with-instrument-weather-waiver",
+      "expectedVerdict": "CLEAR_WITH_WEATHER_WAIVER",
+      "actualVerdict": "CLEAR_WITH_WEATHER_WAIVER",
+      "receiptOk": true,
+      "findingsCount": 0
+    },
+    {
+      "caseFile": "cases/deny-c2-link-latency-exceeded.json",
+      "caseId": "deny-c2-link-latency-exceeded",
+      "expectedVerdict": "DENY_C2_LATENCY_EXCEEDED",
+      "actualVerdict": "DENY_C2_LATENCY_EXCEEDED",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/deny-geofence-tfr-conflict.json",
+      "caseId": "deny-geofence-tfr-conflict",
+      "expectedVerdict": "DENY_GEOFENCE_OR_TFR_CONFLICT",
+      "actualVerdict": "DENY_GEOFENCE_OR_TFR_CONFLICT",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/hold-weather-ceiling-below-min.json",
+      "caseId": "hold-weather-ceiling-below-min",
+      "expectedVerdict": "HOLD_WEATHER_CEILING_BELOW_MIN",
+      "actualVerdict": "HOLD_WEATHER_CEILING_BELOW_MIN",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-incomplete-null-c2-latency.json",
+      "caseId": "negative-incomplete-null-c2-latency",
+      "expectedVerdict": "ABSTAIN_INCOMPLETE_FLIGHT_PLAN",
+      "actualVerdict": "ABSTAIN_INCOMPLETE_FLIGHT_PLAN",
+      "receiptOk": true,
+      "findingsCount": 1
+    },
+    {
+      "caseFile": "cases/negative-stale-notam-feed.json",
+      "caseId": "negative-stale-notam-feed",
+      "expectedVerdict": "ABSTAIN_STALE_NOTAM_FEED",
+      "actualVerdict": "ABSTAIN_STALE_NOTAM_FEED",
+      "receiptOk": true,
+      "findingsCount": 1
+    }
+  ]
+}

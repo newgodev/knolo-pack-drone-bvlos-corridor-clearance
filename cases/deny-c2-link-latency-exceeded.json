@@ -1,0 +1,15 @@
+{
+  "caseId": "deny-c2-link-latency-exceeded",
+  "expectedVerdict": "DENY_C2_LATENCY_EXCEEDED",
+  "flightPlanId": "BVLOS-2026-04",
+  "plannedAltitudeFt": 250,
+  "notamAgeMin": 10,
+  "geofenceInsideCorridor": true,
+  "activeTfrConflict": false,
+  "c2LatencyMs": 340,
+  "redundantC2Ready": true,
+  "cloudCeilingFt": 1600,
+  "windSpeedKt": 11,
+  "visibilitySm": 5,
+  "instrumentWaiverApproved": false
+}

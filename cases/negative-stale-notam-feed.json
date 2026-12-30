@@ -1,0 +1,15 @@
+{
+  "caseId": "negative-stale-notam-feed",
+  "expectedVerdict": "ABSTAIN_STALE_NOTAM_FEED",
+  "flightPlanId": "BVLOS-2026-06",
+  "plannedAltitudeFt": 260,
+  "notamAgeMin": 45,
+  "geofenceInsideCorridor": true,
+  "activeTfrConflict": false,
+  "c2LatencyMs": 110,
+  "redundantC2Ready": true,
+  "cloudCeilingFt": 2000,
+  "windSpeedKt": 8,
+  "visibilitySm": 7,
+  "instrumentWaiverApproved": false
+}

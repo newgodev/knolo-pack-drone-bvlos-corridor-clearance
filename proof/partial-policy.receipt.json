@@ -1,0 +1,113 @@
+{
+  "version": "knolo-receipt-bundle-v1",
+  "type": "openclaw-knolo-query-v1",
+  "pack": {
+    "byteSha256": "41252800331cae28e2f669f4dd44fe089f47b43798c8117a76adc6982b7ed45c",
+    "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3"
+  },
+  "principal": "box:reader",
+  "policy": {
+    "version": 1,
+    "default": "deny",
+    "rules": [
+      {
+        "effect": "allow",
+        "action": "query",
+        "principal": "box:reader",
+        "kind": "chunk"
+      },
+      {
+        "effect": "allow",
+        "action": "read",
+        "principal": "box:reader",
+        "kind": "chunk"
+      }
+    ]
+  },
+  "redacted": {
+    "caller": true
+  },
+  "receipt": {
+    "version": "openclaw-knolo-query-v1",
+    "receiptId": "qr_15586b4582994175b7d0ec5e",
+    "createdAt": "2026-12-30T10:02:14.470Z",
+    "imageId": "drone-bvlos-corridor-clearance",
+    "byteSha256": "41252800331cae28e2f669f4dd44fe089f47b43798c8117a76adc6982b7ed45c",
+    "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3",
+    "query": "geofence weather",
+    "match": "all",
+    "hitCount": 2,
+    "durationMs": 13,
+    "queryResult": {
+      "version": 1,
+      "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3",
+      "plan": {
+        "version": 1,
+        "source": "knowledge-image-v5",
+        "kind": "chunk",
+        "filters": [],
+        "search": null,
+        "limit": 2,
+        "textQuery": {
+          "mode": "all",
+          "terms": [
+            {
+              "text": "geofence",
+              "phrase": false
+            },
+            {
+              "text": "weather",
+              "phrase": false
+            }
+          ],
+          "rank": "relevance"
+        }
+      },
+      "planRoot": "sha256-283769bd14ff8faf2276f2f624c831864bd2934852ce39c181f97d98f7f066b2",
+      "hits": [
+        {
+          "objectId": "sha256-3c29199261c58f92e8f8214c034b5fae5d21a0551796883e0a397b8859aae09e",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-b99fcb7a892fd63211a77a79b535966be7022033e4a05643fc5bf225fd1b5bc5",
+          "kind": "chunk"
+        }
+      ],
+      "resultRoot": "sha256-1666c69baf6c10323aa96d87cf0813a56adb66b8a53a71311aa53297f27e2173"
+    },
+    "authorization": {
+      "version": 1,
+      "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3",
+      "policyRoot": "sha256-f8a22a5f1cc3700af15056343ba8372c80927fe5c618bd69a9ffeb46608df336",
+      "planRoot": "sha256-283769bd14ff8faf2276f2f624c831864bd2934852ce39c181f97d98f7f066b2",
+      "principal": "box:reader",
+      "action": "query",
+      "decision": "allow",
+      "allowedHits": [
+        {
+          "objectId": "sha256-3c29199261c58f92e8f8214c034b5fae5d21a0551796883e0a397b8859aae09e",
+          "kind": "chunk"
+        },
+        {
+          "objectId": "sha256-b99fcb7a892fd63211a77a79b535966be7022033e4a05643fc5bf225fd1b5bc5",
+          "kind": "chunk"
+        }
+      ],
+      "deniedHits": [],
+      "authorizationRoot": "sha256-10d21b257f1e690e424ad400a3464185cdbbcf9c403e52b5d9145cf7a2e46abd"
+    },
+    "returned": [
+      {
+        "objectId": "sha256-3c29199261c58f92e8f8214c034b5fae5d21a0551796883e0a397b8859aae09e",
+        "start": 0,
+        "end": 704
+      },
+      {
+        "objectId": "sha256-b99fcb7a892fd63211a77a79b535966be7022033e4a05643fc5bf225fd1b5bc5",
+        "start": 0,
+        "end": 925
+      }
+    ]
+  }
+}

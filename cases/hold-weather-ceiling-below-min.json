@@ -1,0 +1,15 @@
+{
+  "caseId": "hold-weather-ceiling-below-min",
+  "expectedVerdict": "HOLD_WEATHER_CEILING_BELOW_MIN",
+  "flightPlanId": "BVLOS-2026-05",
+  "plannedAltitudeFt": 240,
+  "notamAgeMin": 9,
+  "geofenceInsideCorridor": true,
+  "activeTfrConflict": false,
+  "c2LatencyMs": 120,
+  "redundantC2Ready": true,
+  "cloudCeilingFt": 600,
+  "windSpeedKt": 10,
+  "visibilitySm": 5,
+  "instrumentWaiverApproved": true
+}

@@ -1,0 +1,15 @@
+{
+  "caseId": "clear-nominal-bvlos-corridor",
+  "expectedVerdict": "CLEAR_BVLOS_CORRIDOR",
+  "flightPlanId": "BVLOS-2026-01",
+  "plannedAltitudeFt": 300,
+  "notamAgeMin": 12,
+  "geofenceInsideCorridor": true,
+  "activeTfrConflict": false,
+  "c2LatencyMs": 115,
+  "redundantC2Ready": true,
+  "cloudCeilingFt": 1800,
+  "windSpeedKt": 12,
+  "visibilitySm": 6,
+  "instrumentWaiverApproved": false
+}

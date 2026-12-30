@@ -1,0 +1,23 @@
+{
+  "packName": "knolo-pack-drone-bvlos-corridor-clearance",
+  "canonicalQuery": "drone bvlos corridor clearance policy rule",
+  "partialQuery": "geofence weather",
+  "license": "Apache-2.0",
+  "allowPrivateUsed": false,
+  "disclaimer": "A receipt is an integrity check; it does not prove an external claim is true.",
+  "pack": "proof/drone-bvlos-corridor-clearance.knolo",
+  "policy": "proof/policy.json",
+  "exportReport": "proof/export-report.json",
+  "sha256": "41252800331cae28e2f669f4dd44fe089f47b43798c8117a76adc6982b7ed45c",
+  "stateRoot": "sha256-6999a82bfe2a089817020f7fb0b22dc3d218fff0afdde8c884d1897144edc9a3",
+  "bytes": 8777,
+  "chunks": 5,
+  "findings": [],
+  "overrides": [],
+  "toolVersions": {
+    "@knolo/box": "0.1.4",
+    "@knolo/cli": "6.2.14",
+    "@knolo/core": "6.2.8",
+    "@knolo/mcp": "0.2.7"
+  }
+}

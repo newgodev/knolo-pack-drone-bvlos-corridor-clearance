@@ -1,0 +1,15 @@
+{
+  "caseId": "clear-with-instrument-weather-waiver",
+  "expectedVerdict": "CLEAR_WITH_WEATHER_WAIVER",
+  "flightPlanId": "BVLOS-2026-02",
+  "plannedAltitudeFt": 280,
+  "notamAgeMin": 18,
+  "geofenceInsideCorridor": true,
+  "activeTfrConflict": false,
+  "c2LatencyMs": 140,
+  "redundantC2Ready": true,
+  "cloudCeilingFt": 800,
+  "windSpeedKt": 14,
+  "visibilitySm": 4,
+  "instrumentWaiverApproved": true
+}
